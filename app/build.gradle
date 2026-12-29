@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+
+// 簽章金鑰不放進 repo。用 -Psigning=/路徑/signing.properties 指定
+def sign = new Properties()
+def signFile = project.findProperty('signing')
+if (signFile) file(signFile).withInputStream { sign.load(it) }
+
+android {
+    namespace 'app.bijiben.notebook'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'app.bijiben.notebook'
+        minSdk 28
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    signingConfigs {
+        if (signFile) release {
+            storeFile new File(file(signFile).parentFile, sign.storeFile)
+            storePassword sign.password
+            keyAlias sign.alias
+            keyPassword sign.password
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            signingConfig signFile ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+    compileOptions { sourceCompatibility 17; targetCompatibility 17 }
+}
+dependencies { implementation 'androidx.core:core:1.13.1' }
