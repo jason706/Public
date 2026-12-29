@@ -1,4 +1,4 @@
-:root{color-scheme:light;--ink:#1b1c20;--sub:#5c5e68;--ln:#e4e5ea;--hl:#ffd93b;--soft:#f1f2f5;--red:#b3261e}
+:root{--n:18px;color-scheme:light;--ink:#1b1c20;--sub:#5c5e68;--ln:#e4e5ea;--hl:#ffd93b;--soft:#f1f2f5;--red:#b3261e}
 [hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -109,3 +109,32 @@ label.lb{font-size:14px;color:var(--sub);display:block;margin-bottom:6px}
 .td>button:nth-last-child(2){justify-content:center;color:var(--sub)}
 .ban.flat{margin:0;width:100%}
 body,button{-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}
+nav.tabs button{flex:1!important}
+.cbar{display:flex;gap:10px;overflow-x:auto;padding:4px 16px 12px;flex:none;position:relative;scrollbar-width:none}.cbar::-webkit-scrollbar{display:none}
+.cb{height:44px;padding:0 18px;border-radius:22px;background:var(--soft);font-size:18px;font-weight:700;flex:none;white-space:nowrap;display:flex;align-items:center}.cb.on{color:#fff}
+.hm{padding-bottom:96px}.hm h3{margin:0;padding:18px 20px 6px;font-size:15px;color:var(--sub)}
+.cards{display:grid;gap:12px;padding:0 16px}.hm .sfs{padding:0 16px 14px}
+.bc{border:0;border-radius:18px;background:#fbf1d5;padding:16px;position:relative;align-items:center}.bc.on{background:#ffe88a}
+.bc b{font-size:21px;line-height:28px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-inline-end:18px}
+.bc .ln{font-size:18px;line-height:27px;color:#5a574e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bc .mt{margin-top:4px;color:#6a665a}
+.tn{position:relative;flex:none;margin-top:12px}.nc .tn img{width:104px;height:104px;border-radius:12px;display:block}
+.tn i{position:absolute;right:6px;top:6px;display:flex;gap:3px;align-items:center;background:#000a;color:#fff;border-radius:10px;padding:1px 7px;font-style:normal;font-size:13px}
+.pn{position:absolute;right:10px;top:8px}
+.crumb{display:flex;align-items:center;padding:0 16px 8px 4px}.crumb .sp button{display:block;min-height:28px;overflow-wrap:anywhere}.crumb .sp b{font-size:20px;display:block;line-height:26px;overflow-wrap:anywhere}
+.fabw{height:0;position:relative;flex:none}.fab{position:absolute;right:20px;bottom:16px;width:64px;height:64px;border-radius:32px;background:var(--hl);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px #0004}
+.er{display:flex;align-items:center;padding:0 20px;border-bottom:1px solid var(--ln)}.er>button:first-child,.ei{width:44px;height:52px;display:flex;align-items:center;flex:none;color:var(--sub)}.er>button:last-child{flex:1;padding:12px 0}.er b{display:block;overflow-wrap:anywhere}.er .mt{font-size:14px;color:var(--sub)}.er .mt.red{color:var(--red)}
+.cg{display:grid;grid-template-columns:repeat(7,1fr);padding:4px 12px;text-align:center}.cg small{color:var(--sub);padding:4px 0}
+.cg button{height:47px;display:flex;flex-direction:column;align-items:center;gap:3px}.cg button span{width:36px;height:36px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:17px}
+.cg .td0 span{font-weight:700;box-shadow:inset 0 0 0 2px var(--ink)}.cg .on span{background:var(--ink);color:#fff}.cg i{display:flex;gap:3px;height:6px}.cg u{width:6px;height:6px;border-radius:3px;background:#d58a00}
+/* 跟著「字體大小」變的文字；--n 是筆記內文的字級 */
+.ed textarea,.fp,.bc .ln{font-size:var(--n)}.bc .ln{line-height:1.5}
+.ed #ti{font-size:calc(var(--n)*1.45)}.bc b{font-size:calc(var(--n)*1.17);line-height:1.35}
+.cb,.nc:not(.bc) b,.tr .nm span,.tr.top .nm span,.sf b,.er b,.crumb .sp b{font-size:calc(var(--n)*.95);line-height:1.4}
+.ch,.nc .ex,.crumb .sp button{font-size:max(12px,calc(var(--n)*.83));line-height:1.5}
+.nc .mt,.er .mt,.sf small,.rt,.tr .nm i{font-size:max(12px,calc(var(--n)*.75));line-height:1.5}
+.cb{height:auto;min-height:44px}.tr,.tr .nm{height:auto;min-height:48px}
+.td textarea{padding:max(0px,calc((44px - var(--n)*1.65)/2)) 0!important}
+.fz{display:flex;align-items:center;justify-content:space-between}.fz button{width:72px;height:60px;border-radius:18px;background:var(--soft);display:flex;align-items:center;justify-content:center}.fz button[disabled]{opacity:.35}.fz span{font-size:20px}.fz b{font-size:44px;font-weight:900}
+.sec[disabled]{opacity:.45}
+.fp{line-height:1.6;height:130px;overflow:hidden;flex:none;overflow-wrap:anywhere}
+.dg .cb,.dg .sf,.dg .tr{transition:transform .15s}.dg .mv{transition:none!important;position:relative;z-index:1;box-shadow:0 4px 12px #0005}.dg .tr.mv{background:#fff6cf;box-shadow:none}

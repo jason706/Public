@@ -262,6 +262,10 @@ public final class MainActivity extends Activity {
             runOnUiThread(() -> getSystemService(ClipboardManager.class).setPrimaryClip(ClipData.newPlainText("筆記", s)));
         }
 
+        @JavascriptInterface public void buzz() {
+            runOnUiThread(() -> web.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS));
+        }
+
         @JavascriptInterface public boolean notifyOn() { return MainActivity.this.notifyOn(); }
 
         @JavascriptInterface public void askNotify() {
