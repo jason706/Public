@@ -115,8 +115,6 @@ nav.tabs button{flex:1!important}
 .bc{border:0;border-radius:18px;background:#fbf1d5;padding:16px;position:relative;align-items:center}.bc.on{background:#ffe88a}
 .bc b{font-size:21px;line-height:28px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-inline-end:18px}
 .bc .ln{font-size:18px;line-height:27px;color:#5a574e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bc .mt{margin-top:4px;color:#6a665a}
-.tn{position:relative;flex:none;margin-top:12px}.nc .tn img{width:104px;height:104px;border-radius:12px;display:block}
-.tn i{position:absolute;right:6px;top:6px;display:flex;gap:3px;align-items:center;background:#000a;color:#fff;border-radius:10px;padding:1px 7px;font-style:normal;font-size:13px}
 .pn{position:absolute;right:10px;top:8px}
 .crumb{display:flex;align-items:center;padding:0 16px 8px 4px}.crumb .sp button{display:block;min-height:28px;overflow-wrap:anywhere}.crumb .sp b{font-size:20px;display:block;line-height:26px;overflow-wrap:anywhere}
 .fabw{height:0;position:relative;flex:none}.fab{position:absolute;right:20px;bottom:16px;width:64px;height:64px;border-radius:32px;background:var(--hl);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px #0004}
