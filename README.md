@@ -4,13 +4,13 @@
 
 ## 下載安裝
 
-[下載筆記本 1.3（APK，約 150 KB）](https://github.com/jason706/Public/raw/HEAD/download/notebook.apk)
+[下載筆記本 1.4（APK，約 150 KB）](https://github.com/jason706/Public/raw/HEAD/download/notebook.apk)
 
 需要 Android 9 以上。用手機打開上面的連結，下載完點開檔案；如果手機詢問，請允許瀏覽器「安裝未知的應用程式」。
 
 已經裝過舊版的話，直接安裝蓋過去就好，筆記會保留。不要先移除舊版，移除會刪掉手機裡的筆記。
 
-SHA-256：`12348fab844fc74f673554dbdf0e03f2ba4396cde1cc9b3545628c193e8e1e46`
+SHA-256：`9dd6a899f777da2722ee01c2325e13e3d4a44c4f77fedacc98309b442fbc42e0`
 
 ## 程式碼
 
